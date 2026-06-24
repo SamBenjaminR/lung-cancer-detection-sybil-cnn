@@ -1,4 +1,4 @@
-# Lung Cancer Detection using Sybil ML and CNN
+# Lung Cancer Detection using Sybil + YOLOv5 + ML and CNN
 
 ## Overview
 
